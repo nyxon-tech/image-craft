@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">How image-craft works</title>
+  <desc id="desc">Five steps in a row: the agent writes a brief, the helper hands it to the Codex CLI in an empty folder, the masters come back with their prompts, the agent looks at each one and retakes for a named defect, then delivers cropped web files with alt text.</desc>
+
+  <rect width="1200" height="360" rx="26" fill="#17130F"/>
+
+  <!-- crop marks: the print-shop motif -->
+  <g stroke="#FF6B4A" stroke-width="2" fill="none">
+    <path d="M20 40 h14 M40 20 v14"/>
+    <path d="M1180 40 h-14 M1160 20 v14"/>
+    <path d="M20 320 h14 M40 340 v-14"/>
+    <path d="M1180 320 h-14 M1160 340 v-14"/>
+  </g>
+
+  <!-- the line the steps sit on -->
+  <path d="M96 150 H1104" stroke="#F6ECD9" stroke-opacity="0.28" stroke-width="2" stroke-dasharray="2 10" stroke-linecap="round"/>
+
+  <g font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="30" fill="#17130F" text-anchor="middle">
+    <g transform="translate(160 150)"><circle r="30" fill="#F6ECD9"/><text y="10">1</text></g>
+    <g transform="translate(380 150)"><circle r="30" fill="#F6ECD9"/><text y="10">2</text></g>
+    <g transform="translate(600 150)"><circle r="30" fill="#F6ECD9"/><text y="10">3</text></g>
+    <g transform="translate(820 150)"><circle r="30" fill="#FF6B4A"/><text y="10">4</text></g>
+    <g transform="translate(1040 150)"><circle r="30" fill="#F6ECD9"/><text y="10">5</text></g>
+  </g>
+
+  <!-- the retake loop: step 4 back to step 2 -->
+  <path d="M820 112 C 820 64, 380 64, 380 108" stroke="#FF6B4A" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M372 98 L380 112 L388 98" stroke="#FF6B4A" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="600" y="62" text-anchor="middle" font-family="'Cascadia Mono', Consolas, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" fill="#FF6B4A">retake: one named defect, one change</text>
+
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif" text-anchor="middle" fill="#F6ECD9">
+    <g font-size="26" font-weight="700">
+      <text x="160" y="228">Brief</text>
+      <text x="380" y="228">Generate</text>
+      <text x="600" y="228">Masters</text>
+      <text x="820" y="228">Look</text>
+      <text x="1040" y="228">Deliver</text>
+    </g>
+    <g font-size="20" fill-opacity="0.78">
+      <text x="160" y="262">style block and</text>
+      <text x="160" y="288">one prompt per file</text>
+      <text x="380" y="262">codex exec in an</text>
+      <text x="380" y="288">empty temp folder</text>
+      <text x="600" y="262">PNG plus its</text>
+      <text x="600" y="288">prompt sidecar</text>
+      <text x="820" y="262">the agent opens</text>
+      <text x="820" y="288">and judges each one</text>
+      <text x="1040" y="262">crop, convert,</text>
+      <text x="1040" y="288">place, alt text</text>
+    </g>
+  </g>
+</svg>

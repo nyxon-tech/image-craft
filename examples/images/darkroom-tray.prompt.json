@@ -1,0 +1,11 @@
+{
+  "file": "darkroom-tray.png",
+  "created": "2026-12-07T18:57:00.000Z",
+  "aiGenerated": true,
+  "generator": "OpenAI Codex CLI built-in image generation (codex-cli 0.174.0-alpha.17)",
+  "width": 1536,
+  "height": 1024,
+  "prompt": "Landscape image, 3:2.\n\nA photographic darkroom workbench under a deep red safelight. A sheet of photo paper lies half submerged in a developer tray, the picture of a mountain ridge only just beginning to appear on it. Bamboo tongs rest on the tray edge, water drops sit on the brushed steel counter, an analogue timer stands out of focus behind. Shot on a 35mm lens at f/2 on Kodak Portra 800 pushed one stop: visible grain, slight halation around the safelight, shallow depth of field, off-centre framing with the tray cut by the left edge of the frame. No people, no hands, no text, no logos, no watermark.",
+  "references": [],
+  "brief": "made by hand, before the helper existed"
+}

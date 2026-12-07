@@ -1,0 +1,17 @@
+{
+  "name": "nyxon",
+  "owner": {
+    "name": "NYXON",
+    "url": "https://github.com/nyxon-tech"
+  },
+  "metadata": {
+    "description": "Agent skills from NYXON."
+  },
+  "plugins": [
+    {
+      "name": "image-craft",
+      "source": "./",
+      "description": "Your coding agent makes real images through your own signed-in OpenAI Codex CLI, with no API key, and knows the craft around it: prompts, styles, looking, retaking, delivering."
+    }
+  ]
+}

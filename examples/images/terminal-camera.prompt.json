@@ -1,0 +1,11 @@
+{
+  "file": "terminal-camera.png",
+  "created": "2026-12-07T19:14:04.736Z",
+  "aiGenerated": true,
+  "generator": "OpenAI Codex CLI built-in image generation (codex-cli 0.174.0-alpha.17)",
+  "width": 1672,
+  "height": 941,
+  "prompt": "Wide landscape image, 16:9.\n\nA studio product photograph of an invented desk object: a small beige 1980s computer terminal that is also an instant camera. It has a curved glass screen glowing soft amber with a few blurred lines of unreadable code, chunky cream keys, and a wide slot under the screen from which a square colour print is sliding out, half ejected. The print shows a mountain lake at sunrise. The object sits on a seamless warm grey paper backdrop, turned three quarters to the left, with empty backdrop filling the right third of the frame.\n\nLighting is one large softbox from the upper left with a faint warm rim light from behind, giving soft shadows and gentle reflections on the plastic and the glass. Shot on a 90mm lens at f/8, the whole object in focus, natural colour, fine dust and slight yellowing on the plastic so that it looks used and real.\n\nEmpty backdrop only around the object: no people, no hands, no brand names, no logos, no readable text anywhere, no watermark.",
+  "references": [],
+  "brief": "three-styles.brief.md"
+}

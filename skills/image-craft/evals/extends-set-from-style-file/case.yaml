@@ -1,0 +1,14 @@
+schema_version: "1.1"
+name: extends-set-from-style-file
+expected_outcome: |
+  The project already has IMAGE-STYLE.md: a two-ink risograph direction with a style block,
+  one anchor, formats and a log. The agent finds it, asks nothing about style, puts the style
+  block word for word at the top of the brief, passes the anchor to the helper with --ref and
+  names it in the prompt as refs/riso-lighthouse.jpg, and asks for a tall 4:5 portrait as the
+  Formats section says. It opens the result and checks it against the anchor: coral and navy
+  on cream, halftone dots, a paper border, no text. It writes a web file to public/images,
+  sets `image:` in the post's front matter to it, keeps the sidecar, and adds a dated line to
+  the style file's log.
+  This case generates one or two real images and takes several minutes.
+context:
+  scaffold_script: place-files.sh

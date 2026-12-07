@@ -1,0 +1,11 @@
+{
+  "file": "persian-sign.png",
+  "created": "2026-12-07T19:22:23.955Z",
+  "aiGenerated": true,
+  "generator": "OpenAI Codex CLI built-in image generation (codex-cli 0.174.0-alpha.17)",
+  "width": 1536,
+  "height": 1024,
+  "prompt": "Landscape image, 3:2.\n\nA photograph of a small neighbourhood bakery shopfront at dusk, taken from across a narrow street on a 35mm lens. Warm light spills from the window onto wet paving stones, flat round breads are stacked on a wooden counter inside, and a striped awning hangs over the door. Above the awning a hand-painted wooden sign reads «نان تازه» exactly, once, in large white Persian brush lettering on a dark green board, written right to left with correctly joined letters. Slight film grain, deep blue evening sky, the shop off-centre to the left.\n\nNo other text anywhere, no people, no logos, no watermark.",
+  "references": [],
+  "brief": "cutout-and-lettering.brief.md"
+}

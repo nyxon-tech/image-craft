@@ -1,0 +1,11 @@
+{
+  "file": "clay-workshop.png",
+  "created": "2026-12-07T19:14:04.759Z",
+  "aiGenerated": true,
+  "generator": "OpenAI Codex CLI built-in image generation (codex-cli 0.174.0-alpha.17)",
+  "width": 1254,
+  "height": 1254,
+  "prompt": "Square image, 1:1.\n\nAn isometric miniature diorama made of matte modelling clay, seen from a high three-quarter angle: a tiny workshop room with two walls cut away, holding a workbench, a round stool, shelves of paint pots, a desk lamp and a single easel with a small landscape painting on it. Everything is slightly chunky, with rounded edges and visible fingerprints and tool marks in the clay. The palette is warm terracotta, sage green, cream and one mustard yellow accent on the lamp. Soft daylight from the upper left, gentle contact shadows, plain pale cream background, the diorama centred with generous space around it.\n\nClay objects only: no people, no characters, no text, no logos, no watermark.",
+  "references": [],
+  "brief": "three-styles.brief.md"
+}

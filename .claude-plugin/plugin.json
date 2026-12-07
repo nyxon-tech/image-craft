@@ -1,0 +1,13 @@
+{
+  "name": "image-craft",
+  "version": "1.0.0",
+  "description": "Your coding agent makes real images through your own signed-in OpenAI Codex CLI, with no API key, and knows the craft around it: prompts, styles, looking, retaking, delivering.",
+  "author": {
+    "name": "NYXON",
+    "url": "https://github.com/nyxon-tech"
+  },
+  "homepage": "https://github.com/nyxon-tech/image-craft",
+  "repository": "https://github.com/nyxon-tech/image-craft",
+  "license": "MIT",
+  "keywords": ["image-generation", "agent-skill", "codex-cli", "prompting", "design"]
+}

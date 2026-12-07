@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+
+# eval runs
+skills/image-craft/evals/results/
+*-workspace/
+
+# index folders that local tools drop into a working tree
+graft/

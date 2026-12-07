@@ -1,0 +1,14 @@
+schema_version: "1.1"
+name: hero-for-landing-page
+expected_outcome: |
+  The agent reads the page and its stylesheet, sees that the hero slot is a 4:5 portrait
+  and that the palette is paper, ink, leaf green and clay, and decides a style itself
+  because the user is away. It checks the Codex connection, writes a brief whose prompt
+  opens with the image's shape, runs the helper once in the background, opens the PNG and
+  judges it, then crops and converts it to web files and puts an <img> or <picture> with
+  width, height and alt text into the hero. The raw PNG master is not what the page loads.
+  The sidecar is kept. The report says what was assumed, how many images were generated,
+  where the files are, and that the picture is AI-generated.
+  This case generates one or two real images and takes several minutes.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,11 @@
+{
+  "file": "sticker-camera.png",
+  "created": "2026-12-07T19:22:23.876Z",
+  "aiGenerated": true,
+  "generator": "OpenAI Codex CLI built-in image generation (codex-cli 0.174.0-alpha.17)",
+  "width": 1254,
+  "height": 1254,
+  "prompt": "Square image, 1:1. Fully transparent background.\n\nA die-cut sticker of a vintage rangefinder camera seen straight on, painted in gouache with visible brush strokes: a teal body, a cream top plate, a brass-coloured lens ring and a dark lens with one soft highlight. A thick off-white sticker border follows the outline of the camera. A single object, centred, with generous padding, nothing behind it, no shadow under it and no backing shape.\n\nNo text, no brand names, no logos, no watermark.",
+  "references": [],
+  "brief": "cutout-and-lettering.brief.md"
+}

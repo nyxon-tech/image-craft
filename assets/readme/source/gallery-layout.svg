@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="884" viewBox="0 0 1200 884" role="img" aria-labelledby="title desc">
+  <title id="title">Images made by the skill</title>
+  <desc id="desc">A contact sheet of eight generated images: a darkroom photograph, a bakery sign in Persian, a clay diorama, three matching risograph prints, a letterpress poster, and a painted camera sticker.</desc>
+
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="884" rx="26"/></clipPath>
+    <clipPath id="a1"><rect x="40" y="140" width="408" height="272" rx="10"/></clipPath>
+    <clipPath id="a2"><rect x="464" y="140" width="408" height="272" rx="10"/></clipPath>
+    <clipPath id="a3"><rect x="888" y="140" width="272" height="272" rx="10"/></clipPath>
+    <clipPath id="b1"><rect x="40" y="476" width="268" height="335" rx="10"/></clipPath>
+    <clipPath id="b2"><rect x="324" y="476" width="268" height="335" rx="10"/></clipPath>
+    <clipPath id="b3"><rect x="608" y="476" width="268" height="335" rx="10"/></clipPath>
+    <clipPath id="b4"><rect x="892" y="476" width="268" height="335" rx="10"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="884" fill="#F6ECD9"/>
+
+    <!-- crop marks: the print-shop motif -->
+    <g stroke="#17130F" stroke-opacity="0.45" stroke-width="2" fill="none">
+      <path d="M20 40 h14 M40 20 v14"/>
+      <path d="M1180 40 h-14 M1160 20 v14"/>
+      <path d="M20 844 h14 M40 864 v-14"/>
+      <path d="M1180 844 h-14 M1160 864 v-14"/>
+    </g>
+
+    <g id="heading">
+      <text x="40" y="84" font-family="'Rockwell Extra Bold', Rockwell, 'Roboto Slab', Georgia, serif" font-weight="800" font-size="46" fill="#17130F" letter-spacing="-0.5">Made by the skill.</text>
+      <text x="40" y="116" font-family="'Cascadia Mono', Consolas, ui-monospace, monospace" font-size="18" fill="#17130F" fill-opacity="0.7">looked at by the agent · one take each · every prompt is in examples/</text>
+    </g>
+
+    <g id="row-a">
+      <image href="../../../examples/images/darkroom-tray.webp" x="40" y="140" width="408" height="272" preserveAspectRatio="xMidYMid slice" clip-path="url(#a1)"/>
+      <image href="../../../examples/images/persian-sign.webp" x="464" y="140" width="408" height="272" preserveAspectRatio="xMidYMid slice" clip-path="url(#a2)"/>
+      <image href="../../../examples/images/clay-workshop.webp" x="888" y="140" width="272" height="272" preserveAspectRatio="xMidYMid slice" clip-path="url(#a3)"/>
+      <g font-family="'Cascadia Mono', Consolas, ui-monospace, monospace" font-size="18" fill="#17130F">
+        <text x="40" y="442">DOCUMENTARY FILM · 3:2</text>
+        <text x="464" y="442">CINEMATIC NIGHT · PERSIAN SIGN</text>
+        <text x="888" y="442">CLAY DIORAMA · 1:1</text>
+      </g>
+    </g>
+
+    <g id="row-b">
+      <image href="../../../examples/images/riso-lighthouse.webp" x="40" y="476" width="268" height="335" preserveAspectRatio="xMidYMid slice" clip-path="url(#b1)"/>
+      <image href="../../../examples/images/riso-sailboat.webp" x="324" y="476" width="268" height="335" preserveAspectRatio="xMidYMid slice" clip-path="url(#b2)"/>
+      <image href="../../../examples/images/riso-observatory.webp" x="608" y="476" width="268" height="335" preserveAspectRatio="xMidYMid slice" clip-path="url(#b3)"/>
+      <image href="../../../examples/images/letterpress-poster.webp" x="892" y="476" width="268" height="335" preserveAspectRatio="xMidYMid slice" clip-path="url(#b4)"/>
+      <g font-family="'Cascadia Mono', Consolas, ui-monospace, monospace" font-size="18" fill="#17130F">
+        <text x="40" y="841">RISOGRAPH · THE ANCHOR</text>
+        <text x="324" y="841">MADE WITH --ref</text>
+        <text x="608" y="841">MADE WITH --ref</text>
+        <text x="892" y="841">LETTERPRESS · EXACT TEXT</text>
+      </g>
+      <!-- the bracket that ties the set together -->
+      <path d="M40 856 v8 h836 v-8" stroke="#FF6B4A" stroke-width="2.5" fill="none"/>
+    </g>
+
+    <!-- the sticker: a cleaned transparent cutout, stuck on like one -->
+    <image id="sticker" href="../../../examples/images/sticker-camera.webp" x="1004" y="-2" width="176" height="176" transform="rotate(9 1092 86)"/>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+{
+  "file": "riso-lighthouse.png",
+  "created": "2026-12-07T19:14:04.747Z",
+  "aiGenerated": true,
+  "generator": "OpenAI Codex CLI built-in image generation (codex-cli 0.174.0)",
+  "width": 1122,
+  "height": 1402,
+  "prompt": "Tall portrait image, 4:5.\n\nA two-colour risograph print of a lighthouse on a rocky headland at night, its beam sweeping across the sky as one broad flat wedge. Printed in fluorescent coral and deep navy ink on cream uncoated paper, with a third darker tone only where the two inks overlap. Flat shapes, no outlines, coarse halftone dots in the sea and the sky, visible paper grain, and slight misregistration so that the coral ink sits a hair off the navy. The lighthouse stands in the lower left third, the beam crosses to the upper right, and a wide band of plain cream paper frames the picture on all four sides.\n\nOnly the three tones described: no gradients, no photographic texture, no text, no signature, no watermark.",
+  "references": [],
+  "brief": "lighthouse.brief.md"
+}

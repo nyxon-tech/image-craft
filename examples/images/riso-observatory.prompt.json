@@ -1,0 +1,13 @@
+{
+  "file": "riso-observatory.png",
+  "created": "2026-12-07T19:18:54.329Z",
+  "aiGenerated": true,
+  "generator": "OpenAI Codex CLI built-in image generation (codex-cli 0.174.0-alpha.17)",
+  "width": 1122,
+  "height": 1402,
+  "prompt": "Tall portrait image, 4:5.\n\nA domed observatory on a round hilltop at night, the slit of its dome open towards the sky. The observatory stands on the right, small against the hill; a winding path climbs to it from the lower left corner as one coral line. The sky holds seven large stars drawn as plain coral dots of different sizes, and nothing else.\n\nA two-colour risograph print in fluorescent coral and deep navy ink on cream uncoated paper, with a third darker tone only where the two inks overlap. Flat shapes with no outlines, coarse halftone dots in the sky and the water, visible paper grain, slight misregistration between the two inks, and a wide band of plain cream paper framing the picture on all four sides. Use `refs/riso-lighthouse.png` as the style reference: the same two inks, the same dot size, grain, border width and level of detail. Only these three tones: no gradients, no photographic texture, no text, no signature, no watermark.",
+  "references": [
+    "riso-lighthouse.png"
+  ],
+  "brief": "matched-set.brief.md"
+}

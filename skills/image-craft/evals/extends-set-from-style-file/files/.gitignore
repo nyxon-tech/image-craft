@@ -1,0 +1,2 @@
+# raw masters stay out of version control; anchors are committed as JPEG
+design/images/*.png

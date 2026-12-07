@@ -1,0 +1,11 @@
+{
+  "file": "letterpress-poster.png",
+  "created": "2026-12-07T19:22:23.943Z",
+  "aiGenerated": true,
+  "generator": "OpenAI Codex CLI built-in image generation (codex-cli 0.174.0-alpha.17)",
+  "width": 1122,
+  "height": 1402,
+  "prompt": "Tall portrait image, 4:5.\n\nA letterpress poster printed on thick cream cotton paper, photographed flat from directly above in soft even daylight, with the paper filling the frame and its rough deckled edges just visible. The headline reads \"IMAGE CRAFT\" exactly, once, set on two lines with \"IMAGE\" above \"CRAFT\", in bold condensed wood-type capitals printed in deep red ink that fills the upper half of the sheet. Under it sits a small woodcut ornament of a folding bellows camera in black ink. At the bottom a single small line reads \"PRINTED TO ORDER\" exactly, in black capitals with wide letter spacing. The ink is slightly uneven and pressed into the paper, with a little salty texture inside the large letters.\n\nNo other text anywhere, no border, no signature, no watermark.",
+  "references": [],
+  "brief": "cutout-and-lettering.brief.md"
+}
