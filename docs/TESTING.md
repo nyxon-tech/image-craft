@@ -47,8 +47,13 @@ Each test agent was asked what in the skill was unclear or had to be guessed. Th
 - Grain compresses badly: a 900 px risograph print needed about 400 KB, and the skill now says to keep the texture and report the size.
 - An image kept while the user was away is logged as not yet seen, and does not become an anchor.
 
+## Install
+
+The plugin route was run against the public repository: `claude plugin marketplace add nyxon-tech/image-craft`, then `claude plugin install image-craft@nyxon`. The installed copy held every file of the skill and its `selftest` passed. A fresh clone passed `claude plugin validate`, the helper's `selftest` and `check`, and a check of every relative link.
+
 ## Not tested
 
+- **`npx skills add`.** The repository uses the `skills/<name>/SKILL.md` layout that the `skills` CLI documents, but the command itself was not run.
 - **macOS and Linux.** The binary locations and install commands come from OpenAI's documentation. The helper's logic for them has not been run.
 - **A standalone install on `PATH`** (npm, winget, Homebrew, the install script). This machine has only the binary bundled in the desktop app.
 - **The ImageMagick command** in `delivery.md`. It is written from ImageMagick's documentation; the sharp, Pillow and ffmpeg commands were run on real images.
